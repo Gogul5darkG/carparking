@@ -1,0 +1,112 @@
+{
+  "nextvehicleid": 4,
+  "nextticketid": 4,
+  "vehicles": [
+    {
+      "id": 1,
+      "type": "TN31CP5195",
+      "number": "BIKE"
+    },
+    {
+      "id": 2,
+      "type": "TN31CP5195",
+      "number": "BIKE"
+    },
+    {
+      "id": 3,
+      "type": "CAR",
+      "number": "TN01AB0002"
+    }
+  ],
+  "slots": [
+    {
+      "id": 1,
+      "type": "CAR",
+      "isoccupied": false
+    },
+    {
+      "id": 2,
+      "type": "CAR",
+      "isoccupied": false
+    },
+    {
+      "id": 3,
+      "type": "CAR",
+      "isoccupied": false
+    },
+    {
+      "id": 4,
+      "type": "CAR",
+      "isoccupied": false
+    },
+    {
+      "id": 5,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 6,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 7,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 8,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 9,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 10,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 11,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 12,
+      "type": "BIKE",
+      "isoccupied": false
+    },
+    {
+      "id": 13,
+      "type": "TRUCK",
+      "isoccupied": false
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "starttime": "2026-05-26T14:25:58.165Z",
+      "endtime": "2026-05-26T14:40:24.221Z",
+      "slotid": 5,
+      "charges": 50
+    },
+    {
+      "id": 2,
+      "starttime": "2026-05-26T14:42:53.185Z",
+      "endtime": "2026-05-26T14:43:59.952Z",
+      "slotid": 5,
+      "charges": 50
+    },
+    {
+      "id": 3,
+      "number": "TN01AB0002",
+      "starttime": "2026-05-26T14:57:54.985Z",
+      "endtime": "2026-05-26T14:58:03.223Z",
+      "slotid": 1,
+      "charges": 50
+    }
+  ]
+}
